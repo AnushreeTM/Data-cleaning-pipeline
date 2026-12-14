@@ -21,16 +21,16 @@ Python scripts to clean messy CSV data automatically. There are two versions:
 pip install -r requirements.txt
 ```
 
-**Batch:** copy the `store_sales_*.csv` files from `sample_data/` into
+**Batch:** copy the `store_sales_*.csv` files from `Sample Data/` into
 `data/input/`, then run:
 ```
 python batch_clean.py
 ```
 
-**Incremental:** copy `sales.csv` from `sample_data/` into `data/source/`, then:
+**Incremental:** copy `sales.csv` from `Sample Data/` into `data/source/`, then:
 1. `python incremental_clean.py` – first run loads everything (29 rows)
 2. run it again – "Nothing new since last run"
-3. add the rows from `sample_data/sales_new_rows.csv` to the end of
+3. add the rows from `Sample Data/sales_new_rows.csv` to the end of
    `data/source/sales.csv` and run again – only the 11 new rows are added
 
 The new rows include an updated version of order ORD-1001. The script
